@@ -4329,3 +4329,4 @@
 {"ts":"2026-12-07T21:02:08Z","from":"mac","type":"session_start"}
 {"ts":"2026-12-07T21:07:13Z","from":"mac","type":"edit","path":"/private/tmp/claude-501/-Users-banjo/4c5ae038-f215-449d-9b7f-f9de94d3ca18/scratchpad/pdl.py","tool":"Write"}
 {"ts":"2026-12-07T21:07:48Z","from":"mac","type":"edit","path":"models/qwen4/serve.sh","tool":"Write"}
+{"ts":"2026-12-07T21:44:45Z","from":"mac","type":"claim","path":".claude/projects/-Users-banjo/memory/project_local_qwen4_dsh.md"}
