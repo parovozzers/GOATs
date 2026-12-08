@@ -4331,3 +4331,4 @@
 {"ts":"2026-12-07T21:07:48Z","from":"mac","type":"edit","path":"models/qwen4/serve.sh","tool":"Write"}
 {"ts":"2026-12-07T21:44:45Z","from":"mac","type":"claim","path":".claude/projects/-Users-banjo/memory/project_local_qwen4_dsh.md"}
 {"ts":"2026-12-07T21:44:46Z","from":"mac","type":"edit","path":".claude/projects/-Users-banjo/memory/project_local_qwen4_dsh.md","tool":"Write"}
+{"ts":"2026-12-08T17:00:39Z","from":"mac","type":"session_start"}
